@@ -8,8 +8,8 @@ on:
         required: true
 
 jobs:
-  create-release:
-    uses: KSPModdingLibs/KSPBuildTools/.github/workflows/create-release.yml@1.1.1
+  internal-create-release:
+    uses: KSPModdingLibs/KSPBuildTools/.github/workflows/create-release.yml@0.0.4
     with:
       solution-file-path: 'Source/MiddleKingdomAerospace.sln'
       use-ckan: true
