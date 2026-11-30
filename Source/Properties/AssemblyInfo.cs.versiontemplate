@@ -35,9 +35,6 @@ using System.Runtime.InteropServices;
 [assembly: AssemblyVersion("@VERSION_MAJOR@.@VERSION_MINOR@.@VERSION_PATCH@")]
 [assembly: AssemblyFileVersion("@VERSION_MAJOR@.@VERSION_MINOR@.@VERSION_PATCH@")]
 
-[assembly: KSPAssembly(name: "MiddleKingdomAerospace"
-                     , versionMajor: @VERSION_MAJOR@
-                     , versionMinor: @VERSION_MINOR@
-                     , versionRevision: @VERSION_PATCH@)]
+[assembly: KSPAssembly("MiddleKingdomAerospace", @VERSION_MAJOR@, @VERSION_MINOR@, @VERSION_PATCH@)]
 
 [assembly: KSPAssemblyDependency("Waterfall", 0, 0)]
