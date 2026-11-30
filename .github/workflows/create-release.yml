@@ -11,6 +11,7 @@ jobs:
   internal-create-release:
     uses: KSPModdingLibs/KSPBuildTools/.github/workflows/create-release.yml@1.1.1
     with:
-      use-msbuild: false
+      solution-file-path: 'Source/MiddleKingdomAerospace.sln'
+      use-ckan: true
       version-string: ${{ inputs.version-string }}
-      artifacts: GameData README CHANGELOG
+      artifacts: GameData README CHANGELOG Ships
