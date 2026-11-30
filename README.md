@@ -23,10 +23,10 @@ I also have a discord server, enter for updates, dev talk or to have fun
 https://discord.gg/CQzk9H84pr
 
 ## Known Issues
--
+- Some nodes for engines are weird, workaround is attaching one engine to the big node, attaching the engines you want and then remove the original one, continue to build.
 
 ## LICENSE
-All art assets (all .dds, .png and .mu files) are distributed under an All Rights Reserved license. 
+All art assets (all .dds, .png and .mu files) and our plugins (.cs and .dll files) are distributed under an All Rights Reserved license. 
 Everything else is under GPL license.
 
-You may not redistribute or re-use these assets without express permission from the author. Updated on June 9th, 2026
+You may not redistribute or re-use these assets without express permission from the author. Updated on November 29th, 2026

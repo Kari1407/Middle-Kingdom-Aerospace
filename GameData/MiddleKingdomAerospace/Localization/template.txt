@@ -65,7 +65,26 @@ Localization
 		#LOC_MKA_switcher_boosters_2 = 
 		#LOC_MKA_switcher_boosters_2_ALT = 
 
-		#LOC_MKA_switcher_YF115_Gimbal = 
+		#LOC_MKA_switcher_Gimbal = 
+		#LOC_MKA_switcher_YF100_F = 
+		#LOC_MKA_switcher_YF100_F_summary = 
+		#LOC_MKA_switcher_YF100_F_description = 
+		#LOC_MKA_switcher_YF100_G = 
+		#LOC_MKA_switcher_YF100_G_summary = 
+		#LOC_MKA_switcher_YF100_G_description = 
+		#LOC_MKA_switcher_YF100_H = 
+		#LOC_MKA_switcher_YF100_H_summary = 
+		#LOC_MKA_switcher_YF100_H_description = 
+
+		#LOC_MKA_switcher_YF100_K = 
+		#LOC_MKA_switcher_YF100_K_description = 
+		#LOC_MKA_switcher_YF100_J = 
+		#LOC_MKA_switcher_YF100_J_description = 
+		#LOC_MKA_switcher_YF100_L = 
+		#LOC_MKA_switcher_YF100_L_description = 
+		
+		#LOC_MKA_switcher_YF100_M = YF100-M
+		#LOC_MKA_switcher_YF100_M_description = 
 
 		#LOC_MKA_switcher_decals = 
 		#LOC_MKA_switcher_decals_names = 
@@ -190,7 +209,23 @@ Localization
 		#LOC_MKA_CZ8_FAIRINGS_description = 
 		#LOC_MKA_CZ8_FAIRINGS_tags = 
 
+		#LOC_MKA_CZ8A_FAIRINGS_title = 
+		#LOC_MKA_CZ8A_FAIRINGS_description = 
+		#LOC_MKA_CZ8A_FAIRINGS_tags = 
+
+		#LOC_MKA_CZ8A_H3_CORE_title = 
+		#LOC_MKA_CZ8A_H3_CORE_description = 
+		#LOC_MKA_CZ8A_H3_CORE_tags = 
+
 		// CZ-10
+
+		#LOC_MKA_YF100K_title = 
+		#LOC_MKA_YF100K_description = 
+		#LOC_MKA_YF100K_tags = 
+
+		#LOC_MKA_YF100M_title = 
+		#LOC_MKA_YF100M_description = 
+		#LOC_MKA_YF100M_tags = 
 
 		// CZ-10A
 
