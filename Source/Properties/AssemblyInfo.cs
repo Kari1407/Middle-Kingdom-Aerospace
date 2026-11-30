@@ -5,12 +5,12 @@ using System.Runtime.InteropServices;
 // General Information about an assembly is controlled through the following
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
-[assembly: AssemblyTitle("MiddleKingdomAerospace")]
+[assembly: AssemblyTitle("StarshipExpansionProject")]
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("")]
-[assembly: AssemblyProduct("MiddleKingdomAerospace")]
-[assembly: AssemblyCopyright("Copyright ©  2026")]
+[assembly: AssemblyProduct("StarshipExpansionProject")]
+[assembly: AssemblyCopyright("Copyright ©  2021")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 
@@ -32,12 +32,15 @@ using System.Runtime.InteropServices;
 // You can specify all the values or you can default the Build and Revision Numbers
 // by using the '*' as shown below:
 // [assembly: AssemblyVersion("1.0.*")]
-[assembly: AssemblyVersion("0.4.0")]
-[assembly: AssemblyFileVersion("0.4.0")]
+[assembly: AssemblyVersion("0.5.0")]
+[assembly: AssemblyFileVersion("0.5.0")]
 
-[assembly: KSPAssembly(name: "MiddleKingdomAerospace"
+[assembly: KSPAssembly(name: "StarshipExpansionProject"
                      , versionMajor: 0
-                     , versionMinor: 4
+                     , versionMinor: 5
                      , versionRevision: 0)]
 
 [assembly: KSPAssemblyDependency("Waterfall", 0, 0)]
+[assembly: KSPAssemblyDependency("B9PartSwitch", 0, 0)]
+[assembly: KSPAssemblyDependency("KSPCommunityFixes", 0, 0)]
+[assembly: KSPAssemblyDependency("HarmonyKSP", 0, 0)]

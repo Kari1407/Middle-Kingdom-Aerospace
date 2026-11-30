@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.5.0 - 2026-11-30
 
 - Fixed thrustProviderModuleIndex in various engines
 - Fixed surface attach node on all individual engines
@@ -16,6 +16,7 @@
 - Adds ZQ-3
 - Adds individual TQ-12A, YF-100F, YF-100K, YF-100M
 - Adds Craft Files
+
 
 ## 0.4.0 - 2026-06-29
 
