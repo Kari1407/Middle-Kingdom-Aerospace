@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Fixed wrong assemblyinfo template
+
+
 ## 0.5.0 - 2026-11-30
 
 - Fixed thrustProviderModuleIndex in various engines
