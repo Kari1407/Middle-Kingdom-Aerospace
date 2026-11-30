@@ -9,6 +9,8 @@ author:
 install:
   - find: MiddleKingdomAerospace
     install_to: GameData
+  - find: Ships/VAB
+    install_to: Ships
 depends:
   - name: ModuleManager
   - name: CommunityResourcePack
@@ -16,6 +18,7 @@ depends:
   - name: Waterfall
   - name: Shabby
   - name: SimpleAdjustableFairings
+  - name: AnimatedDecouplers
 recommends:
   - name: HullcamVDSContinued
   - name: NeptuneCamera

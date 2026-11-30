@@ -1,5 +1,22 @@
 # Changelog
 
+## Unreleased
+
+- Fixed thrustProviderModuleIndex in various engines
+- Fixed surface attach node on all individual engines
+- Updated Materials for all parts
+- Integrated payload adapters on fairings
+- Updates RO patches
+- Updates CZ-7
+- Adds CZ-7A
+- Adds CZ-8
+- Adds CZ-8A
+- Adds CZ-10A
+- Adds CZ-10B
+- Adds ZQ-3
+- Adds individual TQ-12A, YF-100F, YF-100K, YF-100M
+- Adds Craft Files
+
 ## 0.4.0 - 2026-06-29
 
 - Add CZ-7
