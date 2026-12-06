@@ -32,6 +32,9 @@ Localization
 
 		#LOC_MKA_CZ10_FAIRINGS_title = 
 		#LOC_MKA_CZ10_FAIRINGS_EXTENDED_title = 
+		#LOC_MKA_CZ10_CORE_MetalDecal_title =
+		#LOC_MKA_CZ10_CORE_MetalBlank_title =
+		#LOC_MKA_CZ10_CORE_OG10A_title =
 
 		#LOC_MKA_switcher_mount = 
 		#LOC_MKA_switcher_tank = 
@@ -88,6 +91,7 @@ Localization
 
 		#LOC_MKA_switcher_decals = 
 		#LOC_MKA_switcher_decals_names = 
+		#LOC_MKA_switcher_metal =
 		#LOC_MKA_switcher_disabled = 
 		#LOC_MKA_switcher_enabled = 
 		#LOC_MKA_switcher_blank = 
