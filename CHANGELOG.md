@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- Updated zh-cn localization
+- Fixed plumes incorrect scaling for real size
+- Added missing entries on "stock" real scale
+- Fixed the missing glow template on YF-77 mount
+
 ## 0.5.1 - 2026-11-30
 
 - Fixed wrong assemblyinfo template
